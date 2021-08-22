@@ -75,7 +75,9 @@
 * Find a Location for the Plot
 * Plot creation clears land for you, and creates a defined plot 10 blocks deep to allow for underground construction
 * Look down at your feet and type the command
+
 ![create](https://cdn.discordapp.com/attachments/829954693128126465/878902839466930187/create.png)
+
   ###   For Preset Plots use:
 `/vrplot create <small/medium/large> <FloorMaterial>` (FloorMaterial is optional-Default is GRASS_BLOCK)
   ###  For Custom Plot Sizes use:
@@ -103,15 +105,14 @@ Type the Following to Undo/Remove a Plot:
 ***
 
 ![assign/unassign](https://cdn.discordapp.com/attachments/829954693128126465/878924586413068338/assign_a_plot.png)
-    Make sure you have the <PlotID> and the PlayersID (Username)
 
-To Assign A Plot to a Player Use the Command:
+Make sure you have the PlotID and the PlayersID (Username)
 
-`/vrplot assign <PlotID> <PlayerID>`
 
-To Unassign a Plot to a Player:
+To Assign A Plot to a Player Use the Command: `/vrplot assign <PlotID> <PlayerID>`
 
-`/vrplot unassign <PlotID>` 
+
+To Unassign a Plot to a Player: `/vrplot unassign <PlotID>` 
 
 The Command `/vrplot remove <PlotID>` will Also Remove Assigned Plots
 ***
@@ -123,7 +124,9 @@ The Command `/vrplot remove <PlotID>` will Also Remove Assigned Plots
 * Who the Plot is Owned By
 * The Floor Material
 * Expiration of Ownership
+
 ![set](https://cdn.discordapp.com/attachments/829954693128126465/878902852716757022/set.png)
+
 ### Commands:
 `/vrplot set <PlotID> ownedBy <username>`
 #Username Defines Who Own The Plot (PlotID)
