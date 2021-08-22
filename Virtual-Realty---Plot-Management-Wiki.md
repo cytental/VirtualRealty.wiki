@@ -92,7 +92,7 @@
 ![remove undo plot](https://cdn.discordapp.com/attachments/829954693128126465/878219302388506694/How_to_remove_plot.png)
 
 
-### **PLOT REMOVAL IS PERMANANT**
+### **PLOT REMOVAL IS PERMANENT**
 
 Have the PlotID (example <123642>) (you can find the PlotID when you stand in a plot and type the following: 
 
