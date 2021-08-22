@@ -141,33 +141,6 @@ The Command `/vrplot remove <PlotID>` will Also Remove Assigned Plots
 
 ***
 
-![config](https://cdn.discordapp.com/attachments/829954693128126465/878924688632455208/config_yml_banner.png)
-
-    #Test config    
-    
-    data-storage: MYSQL
-      mysql-settings:
-      host: database
-      port: 3306
-      database-name: 's3_pinecraft'
-      database-username: 'u3_ydYfA613bI'
-      database-password: 'mVnqcSP5LHzHDQqo0.3L.wEo'
-      useSSL: false
-      autoReconnect: true
-    h2-settings:
-      web-server:
-       enable: false
-       allow-others: false
-      tcp-server:
-       enable: true
-       allow-others: false
-      database-name: vrdata
-      database-username: virtualrealty
-      database-password: pass123
-
-
-***
-
 ![sizes](https://cdn.discordapp.com/attachments/829954693128126465/878925596044980224/Sizes_yml_banner2.png)
 
     plots-sizes:
