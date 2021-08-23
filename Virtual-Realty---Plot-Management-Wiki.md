@@ -170,7 +170,8 @@ The Command `/vrplot remove <PlotID>` will Also Remove Assigned Plots
 
 * <p><a href="https://github.com/MODNMETL/VirtualRealty">GitHub</a></p>
 * <p><a href="https://discord.gg/H9Jgn6zN4n">Discord</a></p>
-* <p><a href="">Spigot</a></p>
+* <p><a href="https://www.spigotmc.org/resources/virtual-realty.95599/">Latest Spigot</a></p>
+* <p><a href="">Latest Legacy Spigot</a></p>
 
 ***
 
